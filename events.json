@@ -1,0 +1,82 @@
+{
+  "onset": {
+    "Description": "Event onset time in seconds relative to start of continuous recording.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration in seconds (0.0 for point trigger markers).",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "Zero-based sample index of the trigger marker at 1000 Hz."
+  },
+  "value": {
+    "Description": "Raw integer trigger code from the Neuroscan Version 3.0 .cnt event table."
+  },
+  "trial_type": {
+    "Description": "Raw numeric trigger code identifier (trigger_<code_int>); exact condition mapping is not documented in the Dataverse deposit.",
+    "Levels": {
+      "trigger_11": "Numeric Neuroscan trigger code 11 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_12": "Numeric Neuroscan trigger code 12 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_13": "Numeric Neuroscan trigger code 13 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_14": "Numeric Neuroscan trigger code 14 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_15": "Numeric Neuroscan trigger code 15 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_16": "Numeric Neuroscan trigger code 16 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_17": "Numeric Neuroscan trigger code 17 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_18": "Numeric Neuroscan trigger code 18 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_21": "Numeric Neuroscan trigger code 21 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_22": "Numeric Neuroscan trigger code 22 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_23": "Numeric Neuroscan trigger code 23 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_24": "Numeric Neuroscan trigger code 24 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_25": "Numeric Neuroscan trigger code 25 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_26": "Numeric Neuroscan trigger code 26 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_27": "Numeric Neuroscan trigger code 27 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_28": "Numeric Neuroscan trigger code 28 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_31": "Numeric Neuroscan trigger code 31 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_32": "Numeric Neuroscan trigger code 32 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_33": "Numeric Neuroscan trigger code 33 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_34": "Numeric Neuroscan trigger code 34 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_35": "Numeric Neuroscan trigger code 35 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_36": "Numeric Neuroscan trigger code 36 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_37": "Numeric Neuroscan trigger code 37 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_38": "Numeric Neuroscan trigger code 38 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_41": "Numeric Neuroscan trigger code 41 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_42": "Numeric Neuroscan trigger code 42 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_43": "Numeric Neuroscan trigger code 43 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_44": "Numeric Neuroscan trigger code 44 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_45": "Numeric Neuroscan trigger code 45 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_51": "Numeric Neuroscan trigger code 51 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_52": "Numeric Neuroscan trigger code 52 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_53": "Numeric Neuroscan trigger code 53 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_54": "Numeric Neuroscan trigger code 54 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_55": "Numeric Neuroscan trigger code 55 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_57": "Numeric Neuroscan trigger code 57 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_63": "Numeric Neuroscan trigger code 63 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_75": "Numeric Neuroscan trigger code 75 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_76": "Numeric Neuroscan trigger code 76 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_77": "Numeric Neuroscan trigger code 77 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_80": "Numeric Neuroscan trigger code 80 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_81": "Numeric Neuroscan trigger code 81 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_82": "Numeric Neuroscan trigger code 82 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_83": "Numeric Neuroscan trigger code 83 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_84": "Numeric Neuroscan trigger code 84 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_87": "Numeric Neuroscan trigger code 87 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_93": "Numeric Neuroscan trigger code 93 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_95": "Numeric Neuroscan trigger code 95 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_97": "Numeric Neuroscan trigger code 97 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_98": "Numeric Neuroscan trigger code 98 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_99": "Numeric Neuroscan trigger code 99 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_100": "Numeric Neuroscan trigger code 100 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_101": "Numeric Neuroscan trigger code 101 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_102": "Numeric Neuroscan trigger code 102 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_118": "Numeric Neuroscan trigger code 118 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_127": "Numeric Neuroscan trigger code 127 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_139": "Numeric Neuroscan trigger code 139 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_151": "Numeric Neuroscan trigger code 151 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_153": "Numeric Neuroscan trigger code 153 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_163": "Numeric Neuroscan trigger code 163 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_171": "Numeric Neuroscan trigger code 171 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/).",
+      "trigger_228": "Numeric Neuroscan trigger code 228 recorded in the .cnt event table (exact stimulus-to-code mapping is not documented in the Harvard Dataverse deposit; see authors' OSF archive at https://osf.io/yajkz/)."
+    }
+  }
+}
