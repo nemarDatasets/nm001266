@@ -1,53 +1,14 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEG files - Mu Suppression experiment",
+  "description": "Raw continuous scalp EEG, EOG, and EMG recordings from 65 adult participants in a mu suppression experiment, collected for a Registered Report evaluating whether mu suppression is a good measure of the human mirror neuron system. Participants viewed videos of hand movements and non-biological kaleidoscope control videos, with additional resting and own-hand-movement conditions. The data are converted from Neuroscan CNT files to BIDS BrainVision format.",
+  "methods_description": "Data were recorded continuously at 1000 Hz with a Compumedics Neuroscan NuAmps system and no online filters. Each recording has 40 channels: 32 EEG (including A1/A2 mastoids), 4 EOG, and 4 forearm EMG. Trigger markers were extracted from the Neuroscan event tables, and the data were converted to float32 BrainVision format without filtering, downsampling, or re-referencing.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Hobson, Hannah": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.7910/DVN/HMPGYN",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1016/j.cortex.2016.03.019",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001266",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001266",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "EEG files - Mu Suppression experiment",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "20.66 GB (132 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk"
-  ],
-  "description": "Raw continuous scalp EEG, EOG, and EMG recordings from 65 adult participants, collected for a Registered Report examining whether mu suppression is a good measure of the human mirror neuron system. Participants viewed videos of hand movements, with and without an object, and non-biological kaleidoscope control videos, plus resting and own-hand-movement conditions. The data were converted from Neuroscan CNT files to BIDS BrainVision format.",
-  "methods_description": "Recordings were made continuously at 1000 Hz with a Compumedics Neuroscan NuAmps system and no online filters. Each recording has 40 channels: 32 EEG, 4 EOG, and 4 forearm EMG. Trigger markers were extracted from the Neuroscan event tables. Files were converted to float32 BrainVision format without filtering, downsampling, or re-referencing.",
   "keywords": [
     {
       "term": "EEG"
@@ -70,5 +31,44 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
-  "source_hash": "a149b7f9ad068ad1a2f12514de1fb7ff978e479aff57c174a00a421aebcb9834"
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/HMPGYN",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.cortex.2016.03.019",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001266",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001266",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "20.66 GB (132 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "source_hash": "1a8df57e91a93cefa5c54d124a775af1565f9994c6e3ff5f177bd525bb154e2a"
 }
