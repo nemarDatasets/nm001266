@@ -10,8 +10,7 @@
   "HowToAcknowledge": "Please cite the Harvard Dataverse dataset (Hobson, Hannah, doi:10.7910/DVN/HMPGYN, Version 3.0) and the associated Registered Report: Hobson, H. M., & Bishop, D. V. M. (2016). Mu suppression - A good measure of the human mirror neuron system? Cortex, 82, 290-310. https://doi.org/10.1016/j.cortex.2016.03.019.",
   "ReferencesAndLinks": [
     "https://doi.org/10.7910/DVN/HMPGYN",
-    "https://doi.org/10.1016/j.cortex.2016.03.019",
-    "https://osf.io/yajkz/"
+    "https://doi.org/10.1016/j.cortex.2016.03.019"
   ],
   "SourceDatasets": [
     {

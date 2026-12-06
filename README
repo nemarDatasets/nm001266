@@ -5,7 +5,7 @@ This BIDS dataset contains raw continuous scalp EEG, EOG, and EMG recordings fro
 
 ## Source and Scope
 - **Upstream record:** Harvard Dataverse `doi:10.7910/DVN/HMPGYN` (Version 3.0, https://doi.org/10.7910/DVN/HMPGYN), deposited by Hannah Hobson under CC0-1.0.
-- **Scope:** All 65 raw Neuroscan `.cnt` files in Version 3.0 of the Dataverse record were converted to lossless float32 BrainVision format (`.vhdr`/`.vmrk`/`.eeg`). As documented by the author on Dataverse, these 65 files include the 61 participants retained in the published Cortex analyses plus 4 participants who did not retain over 16 trials per condition. Original `.cnt` files are omitted from this release tree and remain linked via the upstream DOI. Analysis scripts and video stimuli are hosted separately by the authors on OSF (https://osf.io/yajkz/).
+- **Scope:** All 65 raw Neuroscan `.cnt` files in Version 3.0 of the Dataverse record were converted to lossless float32 BrainVision format (`.vhdr`/`.vmrk`/`.eeg`). As documented by the author on Dataverse, these 65 files include the 61 participants retained in the published Cortex analyses plus 4 participants who did not retain over 16 trials per condition. Original `.cnt` files are omitted from this release tree and remain linked via the upstream DOI. Analysis scripts and video stimuli are hosted separately by the authors on OSF.
 
 ## Experimental Design and Recording
 - **Task (`task-musuppression`):** Participants viewed videos of hand movements (hand manipulating a pencil, hand performing the same movements without an object) and non-biological kaleidoscope control videos, plus resting and own hand movement conditions.
