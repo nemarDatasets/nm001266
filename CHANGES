@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS conversion of all 65 raw Neuroscan NuAmps .cnt recordings from Harvard Dataverse doi:10.7910/DVN/HMPGYN (Version 3.0) into lossless float32 BrainVision format (38.51 hours total).

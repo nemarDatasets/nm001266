@@ -1,0 +1,8 @@
+{
+  "participant_id": {
+    "Description": "Zero-padded participant identifier corresponding to the numeric Neuroscan .cnt filename in Harvard Dataverse doi:10.7910/DVN/HMPGYN v3.0."
+  },
+  "species": {
+    "Description": "Species of the participant (human adult volunteers per Hobson & Bishop, 2016)."
+  }
+}
