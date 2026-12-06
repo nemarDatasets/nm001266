@@ -1,0 +1,27 @@
+{
+  "Name": "EEG files - Mu Suppression experiment",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Hobson, Hannah"
+  ],
+  "Acknowledgements": "Original raw Neuroscan NuAmps EEG recordings deposited by Hannah Hobson on Harvard Dataverse (doi:10.7910/DVN/HMPGYN, Version 3.0) for Hobson & Bishop (2016), Cortex (doi:10.1016/j.cortex.2016.03.019). Converted to BIDS BrainVision format for NEMAR archiving.",
+  "HowToAcknowledge": "Please cite the Harvard Dataverse dataset (Hobson, Hannah, doi:10.7910/DVN/HMPGYN, Version 3.0) and the associated Registered Report: Hobson, H. M., & Bishop, D. V. M. (2016). Mu suppression - A good measure of the human mirror neuron system? Cortex, 82, 290-310. https://doi.org/10.1016/j.cortex.2016.03.019.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.7910/DVN/HMPGYN",
+    "https://doi.org/10.1016/j.cortex.2016.03.019",
+    "https://osf.io/yajkz/"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.7910/DVN/HMPGYN",
+      "URL": "https://doi.org/10.7910/DVN/HMPGYN",
+      "Version": "3.0"
+    }
+  ],
+  "EthicsApprovals": [
+    "The study received approval from the ethics committee at the University of Oxford (Medical Sciences Interdisciplinary Research Ethics Committee Code: C1-2013-190)."
+  ],
+  "Version": "1.0.0"
+}
