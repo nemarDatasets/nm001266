@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG files - Mu Suppression experiment",
-  "description": "Raw continuous scalp EEG, EOG, and EMG recordings from 65 adult participants in a mu suppression experiment, collected for a Registered Report evaluating whether mu suppression is a good measure of the human mirror neuron system. Participants viewed videos of hand movements and non-biological kaleidoscope control videos, with additional resting and own-hand-movement conditions. The data are converted from Neuroscan CNT files to BIDS BrainVision format.",
-  "methods_description": "Data were recorded continuously at 1000 Hz with a Compumedics Neuroscan NuAmps system and no online filters. Each recording has 40 channels: 32 EEG (including A1/A2 mastoids), 4 EOG, and 4 forearm EMG. Trigger markers were extracted from the Neuroscan event tables, and the data were converted to float32 BrainVision format without filtering, downsampling, or re-referencing.",
+  "description": "Raw continuous scalp EEG, EOG and EMG recordings from 65 adult participants (about 38.5 hours) collected for a Registered Report on mu suppression as a measure of the human mirror neuron system. Participants viewed videos of hand movements and non-biological kaleidoscope control videos, alongside resting and own-hand-movement conditions. Data were converted from Neuroscan CNT files to BIDS BrainVision format.",
+  "methods_description": "Recorded continuously at 1000 Hz with a Compumedics Neuroscan NuAmps system with no online filters. Each recording has 40 channels: 32 EEG channels (including A1/A2 mastoids), 4 EOG channels and 4 forearm EMG channels. Trigger markers were extracted from the Neuroscan event tables. Conversion to float32 BrainVision format applied no filtering, downsampling or re-referencing.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -68,7 +68,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "1a8df57e91a93cefa5c54d124a775af1565f9994c6e3ff5f177bd525bb154e2a"
+  "source_hash": "d0099ec8154748b8a4d3a3e34953312b0dde2d6fd5505ed20248a42c4d4710a6"
 }
